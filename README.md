@@ -20,6 +20,9 @@ Kinas looks here for new versions twice a day and says so when there is one. Set
 
 ## Good to know
 
-- Kinas can also open torrents. Use it only for what you're allowed to download and share.
+- Kinas is for lawful use only: your own videos, and those you're allowed to download, watch and share. You are responsible for what you do with it.
+- Free to use at home. Not open source: it may not be copied, changed, passed on or reused. Share the link to this page instead. The [terms of use](TERMS.txt) apply, and Kinas shows them at the first start.
 - It works inside your home network and isn't reachable from the internet.
 - The [releases](https://github.com/Hmzzzz/kinas-updates/releases) list what changed. The licences of what Kinas contains are in Settings, under Updates.
+
+Copyright (c) 2026 Hmzzzz. All rights reserved.

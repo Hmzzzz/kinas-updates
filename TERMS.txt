@@ -1,0 +1,82 @@
+KINAS: TERMS OF USE AND LICENCE
+Version 1, 25 December 2026
+
+These terms are an agreement between you and the author of Kinas (GitHub user Hmzzzz, "the author"). By pressing "I agree", or by using Kinas, you accept them. If you don't accept them, don't use Kinas and delete it.
+
+
+1. WHAT YOU MAY DO
+
+You may install and use Kinas for free, for yourself and your household, on your own devices. You may pass on the link to the author's download page.
+
+
+2. WHAT YOU MAY NOT DO
+
+Kinas belongs to the author. All rights are reserved. Without the author's written permission you may not:
+
+- copy Kinas, except as needed to install, use and back it up,
+- publish, share, sell, rent or lend it, or offer it as a service,
+- change it, or make other works from it or from parts of it,
+- use its code, design or texts in other projects,
+- take it apart to get at its code, except where the law gives you that right and it can't be taken away by an agreement,
+- remove or change these terms, the author's name or the signature check of updates.
+
+
+3. WORK OF OTHERS
+
+Kinas contains software and lettering made by others, and some parts are adapted from it. Those parts stay under their own licences, which these terms don't limit. They are listed in the file licences.txt inside Kinas, and in Settings under Updates. FFmpeg isn't part of Kinas. Kinas downloads it separately, under its own licence.
+
+
+4. ONLY LAWFUL USE
+
+Kinas is made for lawful use only: your own videos, videos in the public domain, and videos whose owners allow you to download, watch or share them.
+
+You may not use Kinas to get, watch, copy or share anything that you have no right to, to get around copy protection, or for anything else that breaks the law where you are.
+
+
+5. YOU ARE RESPONSIBLE
+
+You alone decide what you add to Kinas, which websites and feeds you connect it to, what you download, and what you share. You are responsible for it, and for what other people do with your Kinas.
+
+- Torrents usually upload to others while they download. Sharing something can be unlawful even where watching it isn't.
+- The author doesn't supply, host, choose, check or know of any films, torrents, websites or feeds that you use, and has no control over them.
+- If somebody makes a claim against the author because you used Kinas unlawfully or broke these terms, you cover the reasonable costs of it, as far as the law allows.
+
+
+6. NO PROMISES
+
+Kinas is a hobby project and is given for free, as it is. The author doesn't promise that it works without faults, suits a certain purpose, stays available, or gets updates or help. Keep copies of everything that matters to you.
+
+
+7. LIABILITY
+
+As far as the law allows, the author isn't liable for damage that comes from using Kinas or from not being able to use it, such as lost data, lost profit, damaged devices, costs of internet use, or claims of others.
+
+Nothing here limits liability that the law doesn't let anybody limit, such as for intent, gross negligence, or harm to life and health. Nothing here takes away rights that you have as a consumer.
+
+
+8. OTHER SERVICES
+
+Kinas can ask services of others for information, for example Wikipedia, Wikidata, TVmaze, IMDb, OpenSubtitles, the Internet Archive and GitHub. They have terms of their own, and you follow them when you use Kinas with these services. They can change or stop at any time.
+
+
+9. YOUR DATA
+
+Kinas has no accounts and sends the author nothing. Your library, profiles and history stay on your PC. To find descriptions, suggestions and subtitles, it sends titles, years and similar details to the services above, and they see your internet address. You can turn this off in Settings.
+
+
+10. UPDATES AND CHANGES
+
+Kinas looks for new versions and installs them when you press Install. A new version can come with new terms. Kinas then shows them to you and asks again.
+
+
+11. END
+
+Your right to use Kinas ends by itself if you break these terms. Then stop using Kinas and delete it. Sections 2, 5, 6, 7 and 12 stay in force.
+
+
+12. LAW
+
+The law of the Republic of Lithuania applies. If you are a consumer in another country, you also keep the protection of its mandatory rules, and may go to its courts. If a part of these terms isn't valid, the rest stays in force.
+
+
+Copyright (c) 2026 Hmzzzz. All rights reserved.
